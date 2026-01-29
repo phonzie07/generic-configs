@@ -1,0 +1,8 @@
+constants:
+  code:
+    error:
+      #    <!-- Series 100 -->
+      -100: 'Failed to save record'
+      -101: 'This mobile number is blocked from performing transactions'
+      0: 'Successful'
+      1: 'Bad request parameter'
